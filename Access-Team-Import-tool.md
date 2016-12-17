@@ -3,6 +3,7 @@
 This tool is a plugin embedded in XrmToolBox.
 It imports access team members from a CVS file.
 
+### *EXPORT COMMING SOON*
 
 In order to work, the CVS file needs to be a specific format.
 Each line represent a record with users that needs to be associated to the record's related access team.
