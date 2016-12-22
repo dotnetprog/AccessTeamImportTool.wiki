@@ -54,7 +54,7 @@ Exemple below show that the first two rows of my csv file are my dual key for my
 For integration and best practice purposes, all attributes that correspond to a Guid (Such as calendar rule,lookup,customer,UniqueIdentifier,virtual) are not shown since Guid changes from an instance to another.
 
 However, you can import access team with guid attributes(lookup,uniqueidentifier,etc..) by creating your own csv file.
-**Exemple :** 
+<BR/> **Exemple :** <BR/>
 `contactid,domainname,domainname` <BR/>
 `<contactidValue>,<user_domainname>,<user_domainname>`
 
