@@ -55,8 +55,9 @@ For integration and best practice purposes, all attributes that correspond to a 
 
 However, you can import access team with guid attributes(lookup,uniqueidentifier,etc..) by creating your own csv file.
 **Exemple :** 
-`contactid,domainname,domainname`
+`contactid,domainname,domainname` <BR/>
 `<contactidValue>,<user_domainname>,<user_domainname>`
+
                 
 
 ## Log usage 
@@ -64,3 +65,5 @@ As you might have noticed,there is log functionality.
 When Importing, the tool logs for every line if it's a success or a failure.
 Clear logs button clears the log box.
 Save log button Save the content of the log box in a txt file.
+
+***
